@@ -1,9 +1,9 @@
-```
-title: "### 异步 Server 的学习与简单实现"
+---
+title: "异步 Server 的学习与简单实现"
 tags:
   - python
 date: 2026-12-02 11:30:00 +0800 # 可选：覆盖文件名里的日期
-```
+---
 
 针对 Python asyncio 的学习，理解其 Coroutine、Event Loop、Futrure、Cocurrency 等核心设计思想，掌握 await、async、asyncio.queue、asyncio.Semaphore 等等基本使用。
 
